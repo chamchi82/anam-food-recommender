@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>안암 맛집 추천기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🍴 안암 맛집 추천기</h1>
+
+  <div class="box">
+    <h2>조건 선택</h2>
+
+    <label>음식 종류</label>
+    <select id="category">
+      <option value="">선택</option>
+      <option>한식</option>
+      <option>중식</option>
+      <option>일식</option>
+      <option>양식</option>
+      <option>카페</option>
+    </select>
+
+    <label>가격대</label>
+    <select id="price">
+      <option value="">선택</option>
+      <option>1만원 이하</option>
+      <option>1~2만원</option>
+      <option>2만원 이상</option>
+    </select>
+
+    <label>식사 목적</label>
+    <select id="purpose">
+      <option value="">선택</option>
+      <option>혼밥</option>
+      <option>친구와 식사</option>
+      <option>데이트</option>
+    </select>
+
+    <button onclick="recommend()">맛집 추천</button>
+    <button onclick="randomRecommend()">랜덤 추천</button>
+  </div>
+
+  <div class="box">
+    <h2>추천 결과</h2>
+    <div id="result">
+      조건을 선택해주세요.
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
